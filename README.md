@@ -9,6 +9,12 @@ Package license: MIT
 
 Summary: Universally unique lexicographically sortable identifier
 
+Development: https://github.com/mdomke/python-ulid
+
+Documentation: https://python-ulid.readthedocs.io/
+
+Universally unique lexicographically sortable identifier
+
 Current build status
 ====================
 
